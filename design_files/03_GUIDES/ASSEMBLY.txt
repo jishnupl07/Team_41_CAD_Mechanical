@@ -1,0 +1,167 @@
+TEAM 41    /    TRIAL 4.1    /    M4 + M5 + M6
+
+Extract the ZIP first. Read Trial41_Guide.pdf.
+Use Trial41.step in Fusion. Try Trial41_Flat.stp for a flat solid import if needed.
+Both are the same size in mm. Choose one. No programmed joints.
+
+REUSING TRIAL 4? Only sheet 3 changes. Reuse both prints and sheets 1 and 2.
+
+NEW BUILD
+Laser all THREE DXFs once each on 400 x 300 x 3 mm clear acrylic.
+1:1, inside cuts first, nominal contours. Confirm kerf compensation with
+operator. Use Trial41_Map.pdf and Cut_key.csv to mark protective film.
+05, 07, 08 and 11 are nested INSIDE window cutouts. Keep all 45 pieces.
+Print T41_Feed_2mm.stl (176 x 144.5) and T41_Chute_2mm.stl (118 x 156) once
+each at actual size. Each shell lies flat on Z0 and is 2 mm high.
+Use PLA, 0.20 layer height, 2 perimeters, 3 top/bottom layers, no supports.
+Do not auto-arrange if using Print_key.csv positions. Smaller bed? Split
+to objects and rearrange without scaling. Verify total time in slicer.
+Sheet 3 contains the five open boxes on the left and the nine new pieces on the right. No card components are required.
+
+GATHER
+2 MG90S with horns and centre screws, 4 M2 screws about 10 mm, nuts and
+washers, side-output BO motor from photo, 2 lever switches, ESP32 camera,
+small cable ties, shims, square, tape, contrasting matte sticker, suitable
+acrylic adhesive and separate PLA-to-acrylic adhesive, M4, M5 and M6 full hex nuts.
+Use workshop-approved bonding methods. Flat plates use butt joints. Keep
+adhesive away from moving parts. Dry-fit first. Do not force a tight bore.
+
+ASSEMBLE
+01 is 250 wide by 286 deep. Mark the vertical drop line at 125 from left,
+140 from front. This is X0 Y0. Y increases toward back. Z starts under base.
+Use STEP to check orientation. The CSV gives solid centroids, not datums.
+
+1  Set walls 02/03 from Y20 to 146, inside faces X +/-75. Small window up.
+   04 rear panel spans Y143 to 146 and Z168 to 278 between walls. Slot rows for bucks go at top. Build against one
+   wall and hold other loose until shelves are aligned. Tape and square.
+2  Put 05 underside Z106, narrow nose forward. 06 underside Z199, hole
+   centred over origin. 08 underside Z217.6, hole on same line. Deck 09
+   underside Z278, back flush at Y146, camera hole in front at origin.
+   The 05 shelf extends Y-17 to 64. 06 and 08 start at Y-20.
+3  Both MG90S insert from above with spline closest to front. Thread lead
+   first. Design body 22.8 long x 12.4 wide, height through spline 28.5.
+   Ear span 32.5, 18.5 below flange, nominal pitch 28, pivot 5.4 forward
+   of case centre. The last two are assumptions. Slots allow adjustment.
+   Openings 24.2 x 13.7 with connected end slots 2.6 wide. Use M2 washers.
+   Confirm shaft centres (0,0) on 05 and (-38,0) on 06. Centre servos and
+   secure the horns before attaching parts. Horn top targets Z121 and 214.
+4  Build the chute from flat parts. Set the two 156 x 11 rails upright
+   on the long edges of the 32 x 156 floor. Fit the 28 x 11 stop between
+   them at the high end. Bond the 20 x 18 pad to the horn at 05, with
+   the 18 dimension front to back. Attach both ribs upright at X +/-7,
+   tall ends at rear. Rest chute on their 45 degree top edges.
+   Centre the chute
+   underneath the drop line with the closed end 20 up the slope from
+   the pad centre. Low end faces front. Sweep empty by hand with horn
+   detached before commanding servo. Make sure it clears both walls.
+5  Put 07 narrow neck on 06 horn, covering drop opening with broad end.
+   Add contrasting matte film. It opens toward front by rotating clockwise
+   up to 90 degrees viewed from above. Adjust 08 for 0.6 clearance over
+   closed shutter including film. Build the square drop tube on a flat surface.
+   Front and back 42/43 are 36 wide. Place sides 44/45 (30 wide) BETWEEN
+   them. All four are 28 high. Check for a clear 30 x 30 bore and 36 x 36
+   outside. Tack, square and bond. Centre it on the underside of 06 at
+   X0 Y0 around the circular aperture. The top is Z199 and bottom Z171.
+   Check the chute clears the tube at every angle before powering servos.
+   Stack both 2 mm rings around the opening on 08. Stand the two
+   trapezoid cheeks with their inside faces at X +/-18, low corners at
+   Y15 and tall corners at Y51. These sit on 08 at Z220.6. Bond the
+   36 mm wide slope BETWEEN them at 45 degrees. Underside at Y15 Z225
+   and Y51 Z261. Check that a nut falls into the ring from the ramp.
+6  Motor and rotor. View motor.jpg from below. Mount the motor flat with
+   shaft pointing UP at (0,76). Metal can points to machine right (+X).
+   Hold plate 11 vertically just behind the motor from X-20 to +60, top
+   edge against underside of deck. Nominal front face Y87.5, lower edge
+   Z236. Use two ties through the slot pairs, around the gearbox and
+   plastic tail. Keep the tie heads behind the plate. Keep leads clear.
+   Photo estimate 68.5 long x 23 wide. Thickness 20 and exposed axle
+   5.5 x 9 are assumptions. Slide plate and shim before bonding. Aim for
+   gearbox top Z273. Support the joint with scrap acrylic if necessary.
+   Check it can rotate without the axle lifting the rotor. Nominal shaft
+   engagement 6. A second shaft on the underside must have free space.
+   Keep the three columns of small rings separate. Test the shaft
+   against one ring per column. From left to right these have double
+   flats 3.9, double flats 4.3 and round bore 5.6. Choose one column.
+   Align and bond FOUR small discs into a straight barrel on the matching
+   24 mm flange using a removable guide. Keep bore clear of adhesive.
+   Insert barrel downward through wheel 10. Bond flange to top of wheel,
+   aligning two small bolt holes. No projections below wheel except
+   centre barrel through deck. Avoid glue on motor or deck. Hand-turn
+   first. Do not drive if loose or warped.
+7  Two stepped cheeks and two 30 x 22.5 rectangles form the feeder.
+   Point feet to rear. Glue feet only to the deck near Y129..142.
+   Inner cheek faces X +/-15. Bottom gap from deck at left 3.5 and at
+   RIGHT 5.5. Right cheek is the stripper. Set rectangular walls BETWEEN
+   cheeks at Y102..104 and 124..126, bottom 3.5 above deck. Align tops
+   Z307. Place support ring 41 flat on these edges. Its 46 mm dimension
+   goes across X. Align the 30 x 20 cutout over the clear opening at X0,
+   Y114. Do not bond the throat to the rotating disc.
+
+   HOPPER. Dry fit narrow ends down. Front and rear panels 37/38 are
+   38 wide at bottom and 98 wide at top. Place side panels 39/40
+   BETWEEN them. Tilt front/back at about 54.1 degrees from horizontal
+   and sides at 51.7 degrees. The intended clear mouth is 90 x 75,
+   clear outlet 30 x 20 and vertical rise 38. Keep the four top edges
+   level. The outer lower edges sit on ring 41, with about 0.1 mm
+   allowance under the front and rear edges. Centre both openings.
+   Square-cut edges meet on a line. Tape the outside first. Bridge
+   small wedge-shaped seams with compatible gap-filling acrylic adhesive
+   on the outside, including around the seat. Keep adhesive out of the
+   nut path. Allow full cure and test small loads before filling.
+   Check the deck and throat for deflection under the new hopper weight.
+   Wheel pocket diameter 12.3, centre radius 40. Floor-to-stripper target
+   5.5 (2.5 over a true 3 mm disc). Measure actual gap with wheel flat.
+   Test thickest M6 passes and two thinnest M4s cannot pass together.
+   If one loose M4 passes riding on disc, reduce clearance. Test a
+   single M4 seated in pocket with a second on top for snagging. If
+   the gap cannot satisfy all tests, separate batches or change nuts.
+   Stop on jams. Do not force the motor. Mount switch levers at opposite
+   rim positions and tune braking by hand before loading a batch.
+   Camera long side across deck, lens down centred in diameter 12 hole.
+   Use two 4 mm insulating pads and two ties through slots, avoiding
+   components and flex. The model shows a 40.5 x 27 reference board.
+   Adjust position and pads for the real lens, clearance and focus. Test
+   while still loose and check all corners of the shutter are visible.
+8  Five acrylic boxes. Each LEFT row of sheet 3 is one complete box. From
+   left to right in each row, take the 44 x 44 floor, two 44 x 29 sides,
+   then two 38 x 29 ends. Bond the longer sides upright ON TOP of the
+   floor, flush to its opposite edges. Insert the short ends between them.
+   Finished outer size 44 x 44 x 32. Inside opening 38 x 38. Leave open.
+   Repeat five times. Cover or deburr sharp edges as the workshop advises.
+
+   Print Trial41_Placement.pdf on A4 landscape at actual size. Check the
+   50 mm bar. Slide it under the base and align the front and side edges.
+   Floor centres from the drop axis, viewed from front, in mm:
+        IDs     Box     X       Y       Relative chute angle
+        12-16   Spare  -94.4   -54.5    -60
+        17-21   M4     -54.5   -94.4    -30
+        22-26   M5       0    -109        0
+        27-31   M6     +54.5   -94.4    +30
+        32-36   Check  +94.4   -54.5    +60
+   Angles are offsets from straight ahead. Zero the servo first. Tape
+   boxes temporarily. Test real drops and tune the positions before fixing.
+   If uncertain, hold the nut for manual removal until CHECK is calibrated.
+
+9  Rear electronics. Use ONE of the following builds.
+   TEMPORARY     Omit PCB and posts. Tie modules to 04 with insulating
+   spacers, three converters lengthwise upright above driver. Keep live
+   pads away from metal. Check the actual jack barrel before using the
+   12.5 hole. Slots accept narrow ties. Cable opening 13 x 17.
+   CUSTOM PCB    E_PCB_reference is only an envelope. 140 x 100 x 1.6 on
+   5 mm insulating spacers, four 3.4 holes at (+/-64,+/-44) relative to
+   board centre. Panel has 3.6 x 9 slots. Using machine axes X right,
+   Z up from the FRONT, jack relief diameter 22 at (+37,-26), cable
+   relief 16 x 20 at (+7,-26). X reverses when looking from rear.
+   Confirm jack, wires, module dimensions and solder joints clear before
+   committing a PCB. No Gerbers included. Blocks represent space claims,
+   not footprints. Allow rear clearance for leads and access.
+
+CYCLE
+Rear pocket, notch right. Turn clockwise viewed from above by half a turn.
+Stop with notch left as nut falls down ramp onto closed shutter. Wait for
+settling, classify and aim before opening. Close after drop, then return
+wheel to pickup position. Use CHECK for uncertain nuts after testing the end position. Stop on a jam.
+Manually test several cycles before adding bulk nuts. No active jam sensor.
+The model includes reference envelopes. Empty discrete motion checks do not
+test feeding, servo limits, wiring, focus, motor braking or actual hardware.
+Files in Source are optional. See the optional folder for regeneration notes.

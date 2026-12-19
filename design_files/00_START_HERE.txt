@@ -1,0 +1,29 @@
+TEAM 41   /   TRIAL 4.1   /   M4, M5, M6
+
+Extract the entire ZIP. Read 03_GUIDES/Trial41_Guide.pdf first.
+
+FOR A NEW BUILD
+01_LASER    Send the 3 DXFs once each. Clear acrylic, 3 mm, 400 x 300 mm
+            per layout, 1:1. Cut internal paths first. Retain all 45 pieces.
+02_PRINT    Send the 2 STLs once each. Black PLA, 100%, flat as supplied,
+            no supports. Each part is 2 mm thick. Ask for the slicer's
+            total time and confirm the three-hour allowance.
+These five files are the only workshop submissions. No card to cut.
+
+UPDATING FROM TRIAL 4
+Reuse both prints, the first two sheets and all five boxes. If sheet 3 is
+already cut, ask the operator to cut ONLY the right-hand group 37-45 in
+the new sheet 3 DXF. Preserve the rectangular opening in part 41.
+If sheet 3 has not been cut, simply use the whole new sheet 3.
+
+FOR YOU
+03_GUIDES    Read ASSEMBLY.txt for details. Match the DXF numbers with
+             Trial41_Map.pdf, mark masking film and retain window pieces.
+             Trial41_Placement.pdf is an optional paper alignment aid.
+04_FUSION    Open Trial41.step. If import fails try Trial41_Flat.stp.
+             Both show the same 89 solids in millimetres.
+05_OPTIONAL  Skip this entire folder to build the machine. It contains
+             Python design scripts and CSV tables for future edits.
+
+The camera, motor and PCB are mechanical references. No electronics design
+or firmware is included. Test mechanical fit, feed and aim before loading.
